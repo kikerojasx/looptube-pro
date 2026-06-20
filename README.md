@@ -1,23 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # LoopTube Pro
 
-LoopTube Pro is a focused YouTube loop player. Paste a link, define a start and end time, and repeat any segment as many times as you need.
+LoopTube Pro is a lightweight web application that lets you watch YouTube videos in a loop. Paste any YouTube link, set a start time and an end time, and the player will automatically repeat that segment for you.
 
-It is useful for many cases:
+Whether you want to focus on a specific part of a video without constantly rewinding, LoopTube Pro makes it simple.
 
-- **Learning** — replay tutorials, courses, or explanations until you understand them.
-- **Practice** — loop musical phrases, language pronunciation, or workout movements.
+## What you can do
+
+- Paste any YouTube URL and load the video instantly.
+- Define start and end times to loop any segment.
+- Capture the current playback position as the start or end point.
+- Toggle looping on or off.
+- Reset the loop to the full video length whenever you want.
+
+## Use cases
+
+- **Learning** — replay tutorials, courses, or explanations until you fully understand them.
+- **Practice** — loop musical phrases, language pronunciation, dance steps, or workout movements.
 - **Review** — revisit key moments from talks, interviews, or training sessions.
-- **Focus** — isolate the part that matters and avoid rewinding manually.
+- **Focus** — isolate the part that matters and avoid manual rewinding.
 
-## Run Locally
+## Tech stack
+
+- React 19 with TypeScript
+- Vite for fast builds
+- Vitest and React Testing Library for tests
+
+## Run locally
 
 **Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open your browser at the URL shown in the terminal.
+
+## Run tests
+
+```bash
+npm test
+```
+
+## Build for production
+
+```bash
+npm run build
+```
